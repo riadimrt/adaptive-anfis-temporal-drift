@@ -1,0 +1,23 @@
+{
+  "source": "World Bank WDI (API v2)",
+  "retrieved": "2026-12-10",
+  "indicators": {
+    "c1": "NY.GDP.PCAP.PP.KD",
+    "c2": "SP.DYN.LE00.IN",
+    "c3": "SL.UEM.TOTL.ZS",
+    "c4": "NE.TRD.GNFS.ZS",
+    "c5": "IT.NET.USER.ZS"
+  },
+  "target": "NY.GDP.PCAP.KD.ZG",
+  "target_definition": "pertumbuhan PDB per kapita tahun t+1 pada baris tahun t",
+  "cost_criteria": [
+    "c3"
+  ],
+  "years": [
+    2000,
+    2022
+  ],
+  "rows": 3201,
+  "entities": 140,
+  "min_years_frac": 0.9
+}

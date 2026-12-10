@@ -1,0 +1,25 @@
+Parameter;Nilai
+n_entities;300
+n_periods;20
+n_criteria;5
+repetitions;10
+seed;20260919
+warmup_periods;3
+window_periods;5
+top_k;20
+population_size;30
+generations;40
+crossover_rate;0.8
+mutation_rate;0.12
+ridge_lambda;0.001
+adapt_policy;detector
+fitness_mode;manuscript
+fitness_weights;[0.4, 0.4, 0.1, 0.1]
+warm_fraction;0.5
+ph_delta;0.05
+ph_lambda;1.0
+ph_min_obs;2
+saw_weights;
+recovery_tolerance;0.1
+recovery_consecutive;2
+scenarios;stationary, gradual_drift, sudden_shift, nonlinear_noise

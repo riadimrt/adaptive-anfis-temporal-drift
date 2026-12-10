@@ -1,0 +1,54 @@
+{
+  "generated_at_utc": "2026-12-10T15:09:54.164882+00:00",
+  "config_sha256": "daf829d8f5123e7cac6ac73f13ccf8188cf0559cd583cd31e9adbfc7527ff067",
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "numpy": "2.4.6",
+  "pandas": "3.1.2",
+  "scipy": "1.17.1",
+  "files": [
+    "config.json",
+    "real_aggregate.csv",
+    "real_comparisons.csv",
+    "real_metrics_by_gaseed.csv",
+    "real_metrics_long.csv",
+    "real_recovery.csv",
+    "real_trace.csv"
+  ],
+  "real": {
+    "rows": 3201,
+    "entities": 140,
+    "periods": [
+      2000,
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022
+    ],
+    "ga_repeats": 5,
+    "scaling": "minmax_train",
+    "cost_cols": [
+      "c3"
+    ],
+    "target_transform": "pct_rank",
+    "shift_time": 2019.0
+  }
+}

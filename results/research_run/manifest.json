@@ -1,0 +1,20 @@
+{
+  "generated_at_utc": "2026-12-10T12:56:37.815877+00:00",
+  "config_sha256": "d2197961c93f4ba3f0b3a596389c1b61c432d0d81b0a0706f0efed39c16da815",
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "numpy": "2.4.6",
+  "pandas": "3.1.2",
+  "scipy": "1.17.1",
+  "files": [
+    "adaptation_gain.csv",
+    "aggregate.csv",
+    "comparisons.csv",
+    "config.json",
+    "metrics_long.csv",
+    "recovery_by_rep.csv",
+    "recovery_summary.csv",
+    "trace.csv"
+  ],
+  "wall_seconds": 1877.4
+}
